@@ -1,0 +1,4 @@
+- display detailed info about loaded model
+- display detailed info about used backend
+- benchmarking
+- test GGUF models
